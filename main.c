@@ -22,8 +22,8 @@ int main() {
 
     dataset_print_info(iris);
 
-    printf("First 151 samples:\n");
-    dataset_print_samples(iris, 151);
+    printf("Showing ALL samples:\n");
+    dataset_print_samples(iris, -1);
 
     // Clean up
     dataset_free(iris);
